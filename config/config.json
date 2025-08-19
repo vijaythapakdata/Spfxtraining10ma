@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "functional-form-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/functionalForm/FunctionalFormWebPart.js",
+          "manifest": "./src/webparts/functionalForm/FunctionalFormWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "FunctionalFormWebPartStrings": "lib/webparts/functionalForm/loc/{locale}.js"
+  }
+}
